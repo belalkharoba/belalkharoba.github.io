@@ -5,4 +5,12 @@
           "package_name": "com.kharoba.chat",
           "sha256_cert_fingerprints": ["C9:2C:26:69:AF:47:0A:0A:D2:7D:E1:DB:05:DA:E9:A3:E5:1C:0C:D0:60:35:B6:CE:06:B1:E2:CC:85:5C:7F:E9"]
     }
+},
+{
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+          "namespace": "android_app",
+          "package_name": "com.belalkharoba.kharobaglobal",
+          "sha256_cert_fingerprints": ["F7:B8:D7:CA:D4:9C:93:70:29:F8:76:31:6F:7D:2B:E2:35:20:F2:24:7F:E8:5E:4D:BC:DF:6E:32:34:FA:94:7A"]
+    }
 }]
