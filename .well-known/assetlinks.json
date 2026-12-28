@@ -1,0 +1,8 @@
+[{
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+          "namespace": "android_app",
+          "package_name": "com.kharoba.chat",
+          "sha256_cert_fingerprints": ["C9:2C:26:69:AF:47:0A:0A:D2:7D:E1:DB:05:DA:E9:A3:E5:1C:0C:D0:60:35:B6:CE:06:B1:E2:CC:85:5C:7F:E9"]
+    }
+}]
